@@ -1,5 +1,7 @@
 # KomichiPlayer
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 KomichiPlayer is an unofficial, native Android fan app that brings together
 music playback, public live-room information, activity updates, offline media
 entry points, multilingual UI, widgets, notifications, and a Shimeji-inspired
