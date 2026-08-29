@@ -1,0 +1,120 @@
+{
+  "site": "komichi.cn + moegirl + komichi-vup + komichi.live",
+  "extractedAt": "2026-08",
+  "sources": {
+    "komichiCn": "https://komichi.cn/",
+    "moegirl": "https://zh.moegirl.org.cn/%E5%9B%9B%E6%97%B6%E5%B0%8F%E8%B7%AF",
+    "komichiVup": "https://komichi-vup.com/",
+    "komichiLive": "https://komichi.live/"
+  },
+  "identity": {
+    "nameJp": "四時小路",
+    "nameRomaji": "Yotsuji Komichi",
+    "nameRubyJp": "四時（よつじ）小路（こみち）",
+    "nicknames": ["小路", "Komichi", "四小时路", "Kimochi"],
+    "group": "VirtuaReal Project (28期)",
+    "live2dModeler": "天雨Rainfall",
+    "bilibiliSpace": "https://space.bilibili.com/1512246445",
+    "bilibiliLiveRoom": "https://live.bilibili.com/1700301235",
+    "biliTopic": "https://www.bilibili.com/v/topic/detail?topic_id=1345550",
+    "tag": "四时小路的新传单",
+    "supportColor": "#FF2231",
+    "emoji": ["⚠️", "🚦"]
+  },
+  "archetype": {
+    "roleCn": "虚拟主播 (Vtuber)",
+    "subRoleCn": "都市传说系",
+    "labelEn": "Urban-Legend Transfer Girl (JK)",
+    "sloganCn": "凌晨四点，夜晚的十字路口。",
+    "catchphraseCn": "诞生于人类想要闪闪发光的欲望，于十字路口徘徊的四时小路登场！",
+    "debut": "2026-08-07",
+    "firstActivity": "2026-08-05",
+    "concept": "在互联网论坛中的都市传说 — 凌晨四点独自在十字路口徘徊的JK女孩, 会在被遇到时递出一张《四时小路个人演唱会》传单, 然后忽然消失。传单上的日期到来之夜, 设备会忽然开始播放她的歌声。"
+  },
+  "facts": {
+    "birthday": "1月31日",
+    "zodiac": "水瓶座",
+    "height": "160 cm",
+    "age": "永远的18岁",
+    "species": "人类",
+    "language": "中文",
+    "fanName": "小路泥",
+    "fanBadgeColor": "RGB(92,150,142)",
+    "xiaoLuDay": "4月16日",
+    "xiaoLuDaySymbol": "+(十字路)"
+  },
+  "moePoints": ["发饰", "泪痣", "围巾", "项圈", "内层挑染", "高中生", "水手服", "及膝袜", "皮鞋"],
+  "characterNotes": {
+    "hairDeco": "是路牌 (hair accessory shaped like a road sign)",
+    "beautyMark": "(:)",
+    "scarf": "红色围巾 (别针也可爱); 大蝴蝶结设计, 像 Q 企鹅",
+    "necklace": "是红绿灯 (self-designed)",
+    "weapon": "巨大路牌 (giant road sign)",
+    "uniform": "黑色学生制服",
+    "favoriteItems": ["路牌", "番茄", "盖饭", "互联网"]
+  },
+  "music": {
+    "genres": ["J-Pop", "术力口 (Vocaloid)", "华语流行", "欧美流行"],
+    "favoriteArtists": ["孙燕姿","顺子","裘德","椎名林檎","Kokia","异世界情绪","Ryo","笹川真生","原口沙辅","Mikito P","胃弱","Lamp"],
+    "recentlyLikes": ["Bialystocks","Spank Happy"]
+  },
+  "achievements": [
+    {"date": "2026-08-07", "note": "出道首播, 当日达成百人舰队成就 (Bilibili)"},
+    {"date": "2026-08-08", "note": "晚间歌回直播中达成千人舰队成就 (VR史上最快)"},
+    {"date": "2026-08-10", "note": "粉丝数突破 30000"},
+    {"date": "2026-08-12", "note": "泽音 / RTX 4060 Ti + 莱恩 装备支援下恢复直播"}
+  ],
+  "schedule": {
+    "weeklyLive": "周一早 8:00 开播音乐电台"
+  },
+  "predebutFamous": [
+    {"by": "花礼前辈", "quote": "把名字读成 Kimochii (気持ちいい)"},
+    {"by": "泽音前辈", "quote": "支援 RTX 4060 Ti 主机"},
+    {"by": "莱恩前辈", "quote": "支援显示器 / 键盘 / 硬盘"}
+  ],
+  "samePeriod": ["小松绿","枝堇","羽啾"],
+  "favoriteVTuber": ["绊爱","P丸様。","游戏部","月之美兔","剑持刀也","绿仙","周央珊瑚"],
+  "favoriteVR前辈": ["七海","悠亚","岁己","轴伊","吉吉","桃星","米汀"],
+  "themeColors": {
+    "siteHeroRed": "#DC3F51",
+    "siteSubBlue": "#4A42A3",
+    "siteAsphalt": "#080B10",
+    "komichiCnInk": "#160F0C",
+    "supportRed": "#FF2231",
+    "moegirlPink": "#E7424D",
+    "moegirlShy": "#F6B9BD",
+    "vupBgDark": "#0C0505"
+  },
+  "social": {
+    "bilibiliSpace": "https://space.bilibili.com/1512246445",
+    "bilibiliLive": "https://live.bilibili.com/1700301235",
+    "biliTopicTag": "https://www.bilibili.com/v/topic/detail?topic_id=1345550",
+    "moegirl": "https://zh.moegirl.org.cn/%E5%9B%9B%E6%97%B6%E5%B0%8F%E8%B7%AF",
+    "site1": "https://komichi.live/",
+    "site2": "https://komichi.cn/",
+    "site3": "https://komichi-vup.com/"
+  },
+  "apis": {
+    "musicApi": "https://komichi.live/api/music",
+    "recommendationsApi": "https://komichi.live/api/recommendations",
+    "galleryImagesPrefix": "https://komichi-vup.com/api/gallery/images/gallery/bilibili",
+    "audioCoversPrefix": "https://komichi-vup.com/api/audio/komichi-covers"
+  },
+  "worldClock": {
+    "concept": "凌晨四点计算器 (04:00 World Clock)",
+    "description": "输入北京时间, 找到此刻有四时小路在的凌晨四点十字路口的城市",
+    "url": "https://komichi-vup.com/four-am",
+    "cities": ["北京","上海","东京","首尔","台北","香港","新加坡","曼谷","迪拜","柏林","巴黎","伦敦","纽约","洛杉矶","悉尼"]
+  },
+  "images": {
+    "moegirlTop": "https://storage.moegirl.org.cn/moegirl/commons/d/d6/%E5%9B%9B%E6%97%B6%E5%B0%8F%E8%B7%AFTOP%E5%9B%BE01.png",
+    "moegirlAvatar": "https://storage.moegirl.org.cn/moegirl/commons/a/aa/%E5%9B%9B%E6%97%B6%E5%B0%8F%E8%B7%AF%E5%A4%B4%E5%83%8F.png",
+    "moegirlFullBody": "https://storage.moegirl.org.cn/moegirl/commons/5/5d/%E5%9B%9B%E6%97%B6%E5%B0%8F%E8%B7%AF%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98.png",
+    "moegirlFullBodySign": "https://storage.moegirl.org.cn/moegirl/commons/e/e3/%E5%9B%9B%E6%97%B6%E5%B0%8F%E8%B7%AF%E5%85%A8%E8%BA%AB%E7%AB%8B%E7%BB%98_%E8%B7%AF%E7%89%8C.png",
+    "komichiCnCharacter": "https://komichi.cn/assets/character-cutout.png",
+    "komichiCnOg": "https://komichi.cn/assets/og-image.png",
+    "komichiVupBg": "https://komichi-vup.com/bg-character.webp",
+    "komichiVupOg": "https://komichi-vup.com/og.jpg",
+    "komichiLiveCover": "https://komichi.live/komichi-violet-collage-v2.png"
+  }
+}

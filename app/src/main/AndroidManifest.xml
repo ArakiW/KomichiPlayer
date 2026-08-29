@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Android 11+ package visibility: 声明我们要查询的 app -->
+    <queries>
+        <!-- B 站 App: 检测是否安装, 然后跳过去拿 SESSDATA -->
+        <package android:name="tv.danmaku.bili" />
+        <package android:name="com.bilibili.app.in" />
+        <!-- 第三方包名 (旧版 B 站) -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="bilibili" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="bili23" />
+        </intent>
+    </queries>
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- 直播闹钟需要 (Android 12+ 必须由用户授权) -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <!-- 开机后自动重设闹钟 -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- 直播开播时, 锁屏自动弹出全屏 LiveLaunchActivity (Android 14+ 必须) -->
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+
+    <!-- 全局桌面 Shimeji: 浮窗 + 无障碍 + 前台服务 + 开机自启 -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application
+        android:name=".KomichiApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KomichiPlayer"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.KomichiPlayer">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 直播开播全屏弹窗 (无 Launcher, 仅由通知 PendingIntent 启动) -->
+        <activity
+            android:name=".ui.live.LiveLaunchActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:showOnLockScreen="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.KomichiPlayer" />
+
+        <!-- Shimeji 权限引导页 -->
+        <activity
+            android:name=".ui.shimeji.ShimejiPermissionActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.KomichiPlayer" />
+
+        <!-- B 站授权页 (WebView 登录拿 SESSDATA) -->
+        <activity
+            android:name=".ui.bilibili.BilibiliAuthActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.KomichiPlayer" />
+
+        <!-- Shimeji 各 ROM 厂商保活引导页 -->
+        <activity
+            android:name=".ui.shimeji.ShimejiBootGuideActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.KomichiPlayer" />
+
+        <service
+            android:name=".service.PlaybackService"
+            android:exported="true"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+                <action android:name="android.media.browse.MediaBrowserService" />
+            </intent-filter>
+        </service>
+
+        <!-- 闹钟广播接收器 (小路开播提醒) -->
+        <receiver
+            android:name=".alarm.LiveAlarmReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="live.komichi.player.LIVE_ALARM" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 开机广播接收器 (重设闹钟) -->
+        <receiver
+            android:name=".alarm.BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- ═══ 桌面小部件: B 站直播状态 (6 种尺寸) ═══ -->
+        <receiver android:name=".widget.LiveWidget1x1Provider" android:exported="true" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_1x1_info" />
+        </receiver>
+        <receiver android:name=".widget.LiveWidget1x2Provider" android:exported="true" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_1x2_info" />
+        </receiver>
+        <receiver android:name=".widget.LiveWidget2x1Provider" android:exported="true" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_2x1_info" />
+        </receiver>
+        <receiver android:name=".widget.LiveWidget2x2Provider" android:exported="true" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_2x2_info" />
+        </receiver>
+        <receiver android:name=".widget.LiveWidget4x1Provider" android:exported="true" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_4x1_info" />
+        </receiver>
+        <receiver android:name=".widget.LiveWidget4x2Provider" android:exported="true" android:label="@string/app_name">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_4x2_info" />
+        </receiver>
+
+        <!-- ═══ 桌面小部件 (B 站直播状态, 6 尺寸共用 KomichiLiveWidgetProvider) ═══ -->
+
+        <!-- ═══ 全局桌面 Shimeji ═══ -->
+        <!-- 前台 Service: 渲染全局浮窗 (TYPE_APPLICATION_OVERLAY) -->
+        <service
+            android:name=".shimeji.ShimejiService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="global_desktop_mascot_renderer" />
+        </service>
+
+        <!-- 无障碍服务: 拉起 Shimeji + 监听窗口变化 -->
+        <service
+            android:name=".shimeji.ShimejiAccessibilityService"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/shimeji_accessibility_config" />
+        </service>
+
+        <!-- 开机自启 -->
+        <receiver
+            android:name=".shimeji.ShimejiBootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>

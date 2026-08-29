@@ -1,0 +1,45 @@
+# Gradle and Kotlin
+.gradle/
+.gradle-home/
+.kotlin/
+build/
+**/build/
+
+# IDE and local SDK configuration
+.idea/
+.vscode/
+*.iml
+local.properties
+
+# Signing keys and service credentials
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+secrets.properties
+google-services.json
+
+# User media and generated packages
+KomichiMedia/
+media-pack/
+*.apk
+*.aab
+*.apks
+*.xapk
+*.kve
+*.mp4
+*.mkv
+*.mov
+*.zip
+
+# Temporary files
+*.log
+*.bak
+*.tmp
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

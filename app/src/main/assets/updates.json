@@ -1,0 +1,27 @@
+{
+  "site": "komichi-vup.com",
+  "endpoint": "/updates",
+  "extractedAt": "2026-08",
+  "log": [
+    {
+      "date": "2026-08",
+      "note": "新增「凌晨四点计算器」页面 (komichi-vup/four-am)"
+    },
+    {
+      "date": "2026-08",
+      "note": "支持简繁中 / EN / JA 多语言切换"
+    },
+    {
+      "date": "2026-08",
+      "note": "筛选翻唱歌 (komichi-vup/sings)"
+    },
+    {
+      "date": "2026-08",
+      "note": "收集粉丝二创画作 (komichi-vup/gallery)"
+    },
+    {
+      "date": "2026-08",
+      "note": "接入了 #四时小路的新传单 Bilibili 话题页"
+    }
+  ]
+}

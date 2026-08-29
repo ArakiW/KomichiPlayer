@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">小路之声 Komichi</string>
+    <string name="app_subtitle">和小路一起听歌</string>
+    <string name="library">全部曲库</string>
+    <string name="favorites">我的收藏</string>
+    <string name="recommendations">小路推荐</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="next">下一首</string>
+    <string name="previous">上一首</string>
+    <string name="shuffle">随机</string>
+    <string name="repeat">循环</string>
+    <string name="favorite_add">收藏到小路歌单</string>
+    <string name="favorite_remove">已加入我的收藏</string>
+    <string name="open_playlist">打开曲库抽屉</string>
+    <string name="open_recommendations">打开小路推荐</string>
+    <string name="refresh">刷新歌单</string>
+    <string name="search_hint">搜歌名 / 原唱</string>
+
+    <!-- 桌面小部件 -->
+    <string name="widget_cover_desc">专辑封面</string>
+    <string name="widget_play_badge">播放状态</string>
+    <string name="widget_play">播放</string>
+    <string name="widget_next">下一首</string>
+    <string name="widget_prev">上一首</string>
+    <string name="widget_loading">小路电台 · 同步中…</string>
+    <string name="widget_idle">点击打开小路之声</string>
+    <string name="widget_pet_desc">小路</string>
+    <string name="widget_offline">未开播</string>
+    <string name="widget_offline_komichi">小路今天还没开播</string>
+    <string name="widget_offline_subscribed">小路今天还没开播 · 订阅提醒</string>
+    <string name="widget_room_default">房间 #1700301235</string>
+    <string name="widget_room_subscribed">房间 #1700301235 · 点击进入订阅</string>
+    <string name="widget_live_title">四时小路直播间</string>
+
+    <!-- 全局 Shimeji 无障碍服务描述 (用户在系统无障碍页能看到) -->
+    <string name="shimeji_acc_desc">让小路在系统桌面上走来走去</string>
+    <string name="shimeji_acc_summary">一群小路全局浮窗, 跨 app 走动, 可拖动</string>
+
+    <!-- Shimeji 前台通知 -->
+    <string name="shimeji_notif_title">小路 Shimeji 在跑</string>
+    <string name="shimeji_notif_text">在系统桌面上走来走去 · 点此打开设置</string>
+    <string name="shimeji_channel_name">小路 Shimeji 后台服务</string>
+    <string name="shimeji_channel_desc">保持 Shimeji 渲染循环在后台跑</string>
+
+    <!-- Shimeji 被杀通知 -->
+    <string name="shimeji_killed_channel_name">小路 Shimeji 状态提醒</string>
+    <string name="shimeji_killed_channel_desc">服务被系统杀进程时通知</string>
+    <string name="shimeji_killed_title">小路被系统杀掉了</string>
+    <string name="shimeji_killed_text">超过 30 分钟没心跳, 可能是省电策略太严. 点此看保活设置.</string>
+
+    <!-- ═══════ Shimeji 引导页 (ShimejiBootGuideActivity) ═══════ -->
+    <string name="shimeji_guide_title">保活 / 自启动引导</string>
+    <string name="shimeji_guide_vendor_fmt">检测到你是: %1$s</string>
+    <string name="shimeji_guide_hint">请按顺序在每个设置页里允许 KomichiPlayer 后台运行. 全做完点底部"我搞定了".</string>
+    <string name="shimeji_guide_done_btn">我搞定了</string>
+    <string name="shimeji_guide_last_done_fmt">上次完成于 %1$s</string>
+    <string name="shimeji_guide_first_time">还没走过这个流程</string>
+    <string name="shimeji_guide_reopen_hint">后期可以随时进设置重新走这个流程</string>
+    <string name="shimeji_guide_open_settings">去设置</string>
+    <string name="shimeji_guide_done_mark">已授权</string>
+    <string name="shimeji_guide_detected_yes">已识别</string>
+    <string name="shimeji_guide_detected_no">未识别</string>
+    <string name="shimeji_guide_rescan">重新检测</string>
+    <string name="shimeji_guide_status_fmt">已授权 %1$d / %2$d 项</string>
+
+    <!-- ═══════ 通用: 电池优化 (所有 ROM 都涉及的) ═══════ -->
+    <string name="shimeji_battery_optim_title">电池优化</string>
+    <string name="shimeji_battery_optim_desc">系统设置 → 电池 → 电池优化 → KomichiPlayer → 不优化
+
+小米/HyperOS 等深度定制 ROM 上, PowerManager 检测可能不准. 若已设为"无限制"但仍显示"未识别", 请直接手动勾选右侧"已授权"</string>
+
+    <!-- ═══════ 各厂商具体项 ═══════ -->
+
+    <!-- 小米 / MIUI -->
+    <string name="shimeji_xiaomi_autostart_title">MIUI 自启动</string>
+    <string name="shimeji_xiaomi_autostart_desc">设置 → 应用自启动 → 允许 KomichiPlayer 自启动</string>
+    <string name="shimeji_xiaomi_battery_title">省电策略 → 无限制</string>
+    <string name="shimeji_xiaomi_battery_desc">MIUI 省电策略把 KomichiPlayer 设为"无限制", 否则进后台会被杀</string>
+    <string name="shimeji_xiaomi_hidden_title">神隐模式</string>
+    <string name="shimeji_xiaomi_hidden_desc">设置 → 电池 → 神隐模式 → KomichiPlayer → 关闭 (避免后台被冻屏)</string>
+
+    <!-- 华为 / 荣耀 -->
+    <string name="shimeji_huawei_autostart_title">应用启动管理</string>
+    <string name="shimeji_huawei_autostart_desc">设置 → 应用 → 应用启动管理 → 允许 KomichiPlayer 自启动</string>
+    <string name="shimeji_huawei_associate_title">关联启动</string>
+    <string name="shimeji_huawei_associate_desc">应用启动管理 → 关联启动 → 允许 (避免被其他 app 拖死)</string>
+    <string name="shimeji_huawei_background_title">启动管理 → 后台活动</string>
+    <string name="shimeji_huawei_background_desc">设置 → 电池 → 启动应用管理 → KomichiPlayer → 允许后台活动</string>
+
+    <!-- OPPO / realme / ColorOS -->
+    <string name="shimeji_oppo_autostart_title">自启动管理</string>
+    <string name="shimeji_oppo_autostart_desc">设置 → 自启动管理 → 允许 KomichiPlayer</string>
+    <string name="shimeji_oppo_freeze_title">耗电保护</string>
+    <string name="shimeji_oppo_freeze_desc">设置 → 电池 → 更多设置 → 关闭"耗电保护"</string>
+    <string name="shimeji_oppo_highusage_title">后台高耗电</string>
+    <string name="shimeji_oppo_highusage_desc">设置 → 电池 → 后台耗电管理 → 允许 KomichiPlayer</string>
+
+    <!-- vivo / iQOO / FuntouchOS -->
+    <string name="shimeji_vivo_autostart_title">自启动</string>
+    <string name="shimeji_vivo_autostart_desc">设置 → 后台高耗电 → 允许 KomichiPlayer</string>
+    <string name="shimeji_vivo_highusage_title">高耗电白名单</string>
+    <string name="shimeji_vivo_highusage_desc">设置 → 电池 → 后台高耗电 → 允许 KomichiPlayer</string>
+
+    <!-- 一加 / HydrogenOS / OxygenOS -->
+    <string name="shimeji_oneplus_autostart_title">自启动管理</string>
+    <string name="shimeji_oneplus_autostart_desc">设置 → 电池 → 自启动管理 → 允许 KomichiPlayer</string>
+
+    <!-- 三星 / OneUI -->
+    <string name="shimeji_samsung_battery_title">后台使用限制</string>
+    <string name="shimeji_samsung_battery_desc">设置 → 电池 → 后台使用限制 → KomichiPlayer → 不受限制</string>
+    <string name="shimeji_samsung_deepsleep_title">深度休眠排除</string>
+    <string name="shimeji_samsung_deepsleep_desc">设置 → 电池 → 省电模式排除 → 关闭 KomichiPlayer 的深度休眠</string>
+
+    <!-- 魅族 / Flyme -->
+    <string name="shimeji_meizu_background_title">后台管理</string>
+    <string name="shimeji_meizu_background_desc">设置 → 权限管理 → 后台管理 → 保持 KomichiPlayer 运行</string>
+
+    <!-- 乐视 -->
+    <string name="shimeji_letv_autostart_title">自启动管理</string>
+    <string name="shimeji_letv_autostart_desc">设置 → 自启动管理 → 允许 KomichiPlayer</string>
+
+    <!-- 锤子 / SmartisanOS -->
+    <string name="shimeji_smartisan_autostart_title">自启动管理</string>
+    <string name="shimeji_smartisan_autostart_desc">设置 → 自启动管理 → 允许 KomichiPlayer</string>
+
+    <!-- UNKNOWN 兜底 -->
+    <string name="shimeji_unknown_app_title">应用详情页</string>
+    <string name="shimeji_unknown_app_desc">请到 系统设置 → 应用 → KomichiPlayer → 把"电池"设为不优化, "自启动"勾上</string>
+</resources>

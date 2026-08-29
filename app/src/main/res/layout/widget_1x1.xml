@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1x1 小部件: 头像 + 直播状态圆点 (右下角) -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_1x1"
+    android:padding="6dp">
+
+    <ImageView
+        android:id="@+id/avatar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/widget_cover_placeholder"
+        android:contentDescription="@string/widget_pet_desc" />
+
+    <ImageView
+        android:id="@+id/status_dot"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_gravity="bottom|end"
+        android:src="@drawable/ic_live_dot_gray" />
+
+</FrameLayout>

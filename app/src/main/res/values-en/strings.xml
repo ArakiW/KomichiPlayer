@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">Komichi Player</string>
+    <string name="app_subtitle">Listen with Komichi</string>
+    <string name="library">All Tracks</string>
+    <string name="favorites">My Favorites</string>
+    <string name="recommendations">Komichi Picks</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
+    <string name="favorite_add">Add to Komichi playlist</string>
+    <string name="favorite_remove">Added to favorites</string>
+    <string name="open_playlist">Open library drawer</string>
+    <string name="open_recommendations">Open Komichi picks</string>
+    <string name="refresh">Refresh library</string>
+    <string name="search_hint">Search title / artist</string>
+
+    <!-- Home widgets -->
+    <string name="widget_cover_desc">Album cover</string>
+    <string name="widget_play_badge">Play state</string>
+    <string name="widget_play">Play</string>
+    <string name="widget_next">Next</string>
+    <string name="widget_prev">Previous</string>
+    <string name="widget_loading">Komichi Radio · syncing…</string>
+    <string name="widget_idle">Tap to open Komichi Player</string>
+    <string name="widget_pet_desc">Komichi</string>
+    <string name="widget_offline">Offline</string>
+    <string name="widget_offline_komichi">Komichi is offline</string>
+    <string name="widget_offline_subscribed">Komichi is offline · alert enabled</string>
+    <string name="widget_room_default">Room #1700301235</string>
+    <string name="widget_room_subscribed">Room #1700301235 · tap to open alert</string>
+    <string name="widget_live_title">Komichi live room</string>
+
+    <!-- Global Shimeji accessibility service description -->
+    <string name="shimeji_acc_desc">Let Komichi walk around your screen</string>
+    <string name="shimeji_acc_summary">Floating Komichi mascots across apps, draggable</string>
+
+    <!-- Shimeji foreground notification -->
+    <string name="shimeji_notif_title">Komichi Shimeji is running</string>
+    <string name="shimeji_notif_text">Walking on your home screen · tap to open settings</string>
+    <string name="shimeji_channel_name">Komichi Shimeji background service</string>
+    <string name="shimeji_channel_desc">Keeps the Shimeji render loop alive in background</string>
+
+    <!-- Shimeji killed-by-OS notification -->
+    <string name="shimeji_killed_channel_name">Komichi Shimeji status</string>
+    <string name="shimeji_killed_channel_desc">Notifies you when the service was killed by the system</string>
+    <string name="shimeji_killed_title">Komichi was killed by the system</string>
+    <string name="shimeji_killed_text">No heartbeat for 30+ min — battery saver may be too strict. Tap to view keep-alive settings.</string>
+
+    <!-- Shimeji guide screen -->
+    <string name="shimeji_guide_title">Keep-alive / Autostart Guide</string>
+    <string name="shimeji_guide_vendor_fmt">Detected device: %1$s</string>
+    <string name="shimeji_guide_hint">Allow KomichiPlayer to run in the background in each settings page, in order. Tap "I'm done" at the bottom when finished.</string>
+    <string name="shimeji_guide_done_btn">I’m done</string>
+    <string name="shimeji_guide_last_done_fmt">Last completed: %1$s</string>
+    <string name="shimeji_guide_first_time">You haven’t done this yet</string>
+    <string name="shimeji_guide_reopen_hint">You can revisit this from settings anytime</string>
+    <string name="shimeji_guide_open_settings">Open</string>
+    <string name="shimeji_guide_done_mark">Authorized</string>
+    <string name="shimeji_guide_detected_yes">Detected</string>
+    <string name="shimeji_guide_detected_no">Not detected</string>
+    <string name="shimeji_guide_rescan">Rescan</string>
+    <string name="shimeji_guide_status_fmt">Authorized %1$d / %2$d</string>
+
+    <!-- Generic: battery optimization (applies to all ROMs) -->
+    <string name="shimeji_battery_optim_title">Battery optimization</string>
+    <string name="shimeji_battery_optim_desc">Settings → Battery → Battery optimization → KomichiPlayer → Don’t optimize\n\nOn MIUI/HyperOS the PowerManager check is unreliable. If you have set it to "Unrestricted" but it still shows "Unrecognized", please just tick the "Done" checkbox on the right.</string>
+
+    <!-- Xiaomi / MIUI -->
+    <string name="shimeji_xiaomi_autostart_title">MIUI Autostart</string>
+    <string name="shimeji_xiaomi_autostart_desc">Settings → App autostart → Allow KomichiPlayer</string>
+    <string name="shimeji_xiaomi_battery_title">Battery saver → No restrictions</string>
+    <string name="shimeji_xiaomi_battery_desc">Set KomichiPlayer to "No restrictions", otherwise it will be killed in background</string>
+    <string name="shimeji_xiaomi_hidden_title">Hidden mode</string>
+    <string name="shimeji_xiaomi_hidden_desc">Settings → Battery → Hidden mode → KomichiPlayer → Disable</string>
+
+    <!-- Huawei / Honor -->
+    <string name="shimeji_huawei_autostart_title">App launch management</string>
+    <string name="shimeji_huawei_autostart_desc">Settings → Apps → App launch → Allow KomichiPlayer autostart</string>
+    <string name="shimeji_huawei_associate_title">Associated launch</string>
+    <string name="shimeji_huawei_associate_desc">App launch → Associated launch → Allow (so other apps don’t kill it)</string>
+    <string name="shimeji_huawei_background_title">Background activity</string>
+    <string name="shimeji_huawei_background_desc">Settings → Battery → App launch → KomichiPlayer → Allow background</string>
+
+    <!-- OPPO / realme / ColorOS -->
+    <string name="shimeji_oppo_autostart_title">Autostart management</string>
+    <string name="shimeji_oppo_autostart_desc">Settings → Autostart management → Allow KomichiPlayer</string>
+    <string name="shimeji_oppo_freeze_title">Freeze on idle</string>
+    <string name="shimeji_oppo_freeze_desc">Settings → Battery → More settings → Disable "Freeze on idle"</string>
+    <string name="shimeji_oppo_highusage_title">Background high power usage</string>
+    <string name="shimeji_oppo_highusage_desc">Settings → Battery → Background power usage → Allow KomichiPlayer</string>
+
+    <!-- vivo / iQOO / FuntouchOS -->
+    <string name="shimeji_vivo_autostart_title">Autostart</string>
+    <string name="shimeji_vivo_autostart_desc">Settings → Background high power → Allow KomichiPlayer</string>
+    <string name="shimeji_vivo_highusage_title">High power whitelist</string>
+    <string name="shimeji_vivo_highusage_desc">Settings → Battery → Background high power → Allow KomichiPlayer</string>
+
+    <!-- OnePlus -->
+    <string name="shimeji_oneplus_autostart_title">Autostart management</string>
+    <string name="shimeji_oneplus_autostart_desc">Settings → Battery → Autostart management → Allow KomichiPlayer</string>
+
+    <!-- Samsung / OneUI -->
+    <string name="shimeji_samsung_battery_title">Background usage limit</string>
+    <string name="shimeji_samsung_battery_desc">Settings → Battery → Background usage limit → KomichiPlayer → Unrestricted</string>
+    <string name="shimeji_samsung_deepsleep_title">Deep sleep exclusion</string>
+    <string name="shimeji_samsung_deepsleep_desc">Settings → Battery → Power saving exclusion → Disable deep sleep for KomichiPlayer</string>
+
+    <!-- Meizu / Flyme -->
+    <string name="shimeji_meizu_background_title">Background management</string>
+    <string name="shimeji_meizu_background_desc">Settings → Permissions → Background management → Keep KomichiPlayer running</string>
+
+    <!-- LeTV -->
+    <string name="shimeji_letv_autostart_title">Autostart management</string>
+    <string name="shimeji_letv_autostart_desc">Settings → Autostart management → Allow KomichiPlayer</string>
+
+    <!-- Smartisan -->
+    <string name="shimeji_smartisan_autostart_title">Autostart management</string>
+    <string name="shimeji_smartisan_autostart_desc">Settings → Autostart management → Allow KomichiPlayer</string>
+
+    <!-- UNKNOWN fallback -->
+    <string name="shimeji_unknown_app_title">App details</string>
+    <string name="shimeji_unknown_app_desc">Go to Settings → Apps → KomichiPlayer → set Battery to "Don’t optimize", enable "Autostart"</string>
+</resources>
