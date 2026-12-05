@@ -1,5 +1,7 @@
 # 四时小路 · 小路之声（KomichiPlayer）
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20Cola-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
+
 [简体中文](README.md) | [English](README.en.md)
 
 小路之声（KomichiPlayer）是一个面向四时小路公开内容生态的非官方原生 Android 粉丝应用，整合音乐播放、公开直播间信息、动态更新、离线媒体入口、多语言界面、桌面小组件、通知，以及受 Shimeji 启发的全局桌宠。
@@ -91,3 +93,9 @@ APP 可以读取或打开 Bilibili、`komichi.live`、`komichi.cn`、`komichi-vu
 ## 开源许可
 
 源代码和程序生成的占位素材使用 [MIT License](LICENSE)。外部名称、商标、链接内容以及 [NOTICE.md](NOTICE.md) 中说明的其他素材不在 MIT 授权范围内。
+
+## 支持作者
+
+本项目 100% 免费开源。如果它对你有帮助或带来了乐趣，欢迎自愿请我喝一瓶冰可乐：
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-请我喝冰可乐%20%7C%20Buy%20me%20a%20Cola-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)

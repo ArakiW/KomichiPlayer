@@ -1,5 +1,7 @@
 # 四时小路 · 小路之声 / KomichiPlayer
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20Cola-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
+
 [简体中文](README.md) | [English](README.en.md)
 
 Voice of Komichi (小路之声 / KomichiPlayer) is an unofficial native Android fan
@@ -112,3 +114,9 @@ strings synchronized across all four supported languages.
 Source code and procedural placeholder assets are available under the
 [MIT License](LICENSE). External names, trademarks, linked content, and assets
 noted in [NOTICE.md](NOTICE.md) are not granted under that license.
+
+## Support
+
+This project is 100% free and open source (tips are purely voluntary). If you find it useful, you can buy me a cold cola on Ko-fi:
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20Cold%20Cola-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
