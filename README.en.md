@@ -1,6 +1,6 @@
 # 四时小路 · 小路之声 / KomichiPlayer
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20Cola-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20Cold%20Cola-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/arakiw)
 
 [简体中文](README.md) | [English](README.en.md)
 
